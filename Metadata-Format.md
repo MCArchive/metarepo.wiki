@@ -22,6 +22,8 @@ authors: [Nobody]
 Markdown is supported in the description field.
 - `authors` should be a list of author names.
 
+# Mod Versions
+
 Next is a list of versions. This starts with a `versions:` field, followed by an indented list of versions available
 for this mod. Every new version starts with a `-` character on the left. Mod versions should always be listed in sorted
 order from newest to oldest.
@@ -51,6 +53,8 @@ discernable version numbering, the `name` field should be some sort of unique id
 It is acceptable to have multiple versions with the same name, although it should be avoided if possible.
 - `mcvsn` is a list of Minecraft versions supported by this version of the mod. It is usually written on a single line, like this: `[1.2.5, 1.2.4, 1.2.3]`. The brackets must be included even if there is only a single version.
 
+# Files
+
 Next is the `files` field, which contains a list of files released with this version of the mod. Most mods will only have
 a single file per version, but some mods were distributed either in multiple separate modules, or with separate files
 for the client and server. These mods should have all of the files associated with a single version grouped together in
@@ -77,6 +81,8 @@ the files list for that version.
 a sha256 hash of the archived file.
 - `ipfs` field should contain the file's IPFS hash. This allows the site to store the file and generate a download link for it.
 See <IPFS article> for more information on adding files to IPFS.
+
+# URLs
 
 Lastly, the `urls` list should list offical download links for the mod if they are available.
 There are two types of URL entry, `page` and `original`. The `page` URL should be a link to the mod's official download
