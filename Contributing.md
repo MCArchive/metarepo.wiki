@@ -1,5 +1,6 @@
 This page describes how to contribute to the Minecraft Archive. It assumes you have a basic knowledge of how to use
-git and how to write YAML, and that you have already read the page about the [metadata format](Metadata-Format).
+git and how to write YAML, and that you have already read the pages about the [metadata format](Metadata-Format)
+and [IPFS](IPFS).
 
 Before contributing, please be sure you read this entire page, as it contains several guidelines on how to contribute
 properly.
